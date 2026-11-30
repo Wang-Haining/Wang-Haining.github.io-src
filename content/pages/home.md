@@ -1,9 +1,9 @@
 Title:
 url:
 save_as: index.html
-Description: Haining Wang, PhD (Indiana University School of Medicine) studies whom diagnosis codes, science indicators, and AI systems count and drop, using language models on clinical notes, NIH and NSF awards, and library AI. News, papers, and projects.
+Description: Haining Wang, PhD (Indiana University School of Medicine), studies how AI and data shape care, access, and policy, and who gets left out. News, papers, and projects.
 
-Hi 👋, I'm a postdoctoral fellow in Biostatistics and Health Data Science at the Indiana University School of Medicine, with a PhD in Information Science from Indiana University. Hospitals, libraries, and science agencies decide through diagnosis codes, indicators, and AI systems that someone else designed. I study whom those systems count, whom they drop, and who is in a position to check. I use language models, built with experts, to read clinical notes, award text, and AI answers at scale, and dated changes in policy to test what moves the count. That has meant [screening medication lists for alcohol use disorder that diagnosis codes miss](https://dualr.hainingwang.org), showing [whom NIH and NSF indicators stop counting](/research#metasci), and building checks an institution can run on its own: [a fairness audit for library AI assistants](https://doi.org/10.1057/s41599-026-08465-5) and [a small open model that keeps writers anonymous](https://hdl.handle.net/2022/33626).
+Hi 👋, I'm a postdoctoral fellow in Biostatistics and Health Data Science at the Indiana University School of Medicine, with a PhD in Information Science from Indiana University. I study how AI and data shape care, access, and policy, and who gets left out. On care, my language models find [alcohol use disorder that diagnosis codes miss](https://doi.org/10.64898/2026.11.25.26368618), in clinical notes and [medication lists](https://dualr.hainingwang.org). On access, I [audit whether AI serves library patrons fairly](https://doi.org/10.1057/s41599-026-08465-5), and I [teach models to rewrite scientific abstracts for high school readers](https://doi.org/10.1007/s11192-025-05386-z). On policy, I use causal inference to test [whether NIH and NSF policies do what they promise](/research#metasci).
 
 
 <br>
