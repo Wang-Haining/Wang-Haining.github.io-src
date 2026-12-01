@@ -98,8 +98,6 @@ DualReasoning shows great promise in incorporating messy medication information 
 
 * (Mar 13, 2024) I delivered a presentation titled "AI4Library" at *Nankai University*, covering the fundamentals of LLMs, their capabilities, surrounding hype, and their applications within librarianship.
 
-* (Jan 31, 2024) I joined the *Center for Rare Book Conservation and Restoration Research* at Wuhan University as a Research Affiliate.
-
 * (Jan 29, 2024) I joined [*Digital Humanities Quarterly*](https://www.digitalhumanities.org/dhq/) as Data Analytics Editor.
 
 * (Jan 18, 2024) My invited column ["Defending Against Authorship Identification Attacks"](https://montrealethics.ai/defending-against-authorship-identification-attacks/) was published by the *Montreal AI Ethics Institute*.
