@@ -11,6 +11,20 @@
 
 [[pub]]
 section = "journal"
+authors = "Wang, H."
+year = "forthcoming"
+title = "Ending the NIH embargo accelerated public access to funded research, but substantial delays remain"
+venue = "Proceedings of the National Academy of Sciences"
+url = "https://arxiv.org/abs/2609.14842"
+tags = ["metasci", "health"]
+links = [
+  { kind = "pdf", url = "https://arxiv.org/pdf/2609.14842" },
+  { kind = "code", url = "https://github.com/Wang-Haining/nih_embargo" },
+  { kind = "preprint", url = "https://arxiv.org/abs/2609.14842" },
+]
+
+[[pub]]
+section = "journal"
 authors = "Herring, S. C., Lee, S., Wang, H., & Yan, Y."
 year = "forthcoming"
 title = "Can LLMs do computer-mediated discourse analysis?"
@@ -314,19 +328,6 @@ tags = ["metasci"]
 links = [
   { kind = "pdf", url = "https://arxiv.org/pdf/2609.19552" },
   { kind = "code", url = "https://github.com/Wang-Haining/wonka" },
-]
-
-[[pub]]
-section = "preprint"
-authors = "Wang, H."
-year = "2026"
-title = "Ending the NIH embargo accelerated public access to funded research, but substantial delays remain"
-venue = "arXiv"
-url = "https://arxiv.org/abs/2609.14842"
-tags = ["metasci", "health"]
-links = [
-  { kind = "pdf", url = "https://arxiv.org/pdf/2609.14842" },
-  { kind = "code", url = "https://github.com/Wang-Haining/nih_embargo" },
 ]
 
 [[pub]]
