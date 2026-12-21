@@ -240,6 +240,18 @@ links = []
 
 [[pub]]
 section = "preprint"
+authors = "Xiong, C., Wang, H., Jiang, S., Wang, Y., Liu, X., Tu, W., Lai, D., Song, Q., Yang, B., Liangpunsakul, S., & Su, J."
+year = "2026"
+title = "Social determinants of health and alcohol-associated hepatitis in the All of Us Research Program"
+venue = "medRxiv"
+url = "https://doi.org/10.64898/2026.12.19.26371017"
+tags = ["health"]
+links = [
+  { kind = "pdf", url = "https://www.medrxiv.org/content/10.64898/2026.12.19.26371017v1.full.pdf" },
+]
+
+[[pub]]
+section = "preprint"
 authors = "Wang, H., Chen, Y., Arif, M., Pal, D., Xiong, C., Liu, H., Liangpunsakul, S., Desai, A. P., Tu, W., Gawrieh, S., & Su, J."
 year = "2026"
 title = "MedDx, a training-free AI phenotyping model, identifies alcohol use disorder in cirrhosis with hepatologist-level agreement"
