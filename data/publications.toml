@@ -34,6 +34,17 @@ links = [ { kind = "code", url = "https://github.com/Wang-Haining/CMD-AInotator"
 
 [[pub]]
 section = "journal"
+authors = "Walsh, J. A., Flanders, J., Bauman, S., Clark, A., Wang, H., Lee, J., & Lee, B. C. G."
+year = "2026"
+title = "Emerging from Cocoon. Refactoring Digital Humanities Quarterly as a static publication"
+venue = "Code4Lib Journal"
+details = "(62)"
+url = "https://journal.code4lib.org/articles/18631"
+tags = ["metasci"]
+links = [ { kind = "code", url = "https://github.com/Digital-Humanities-Quarterly/dhq-journal" } ]
+
+[[pub]]
+section = "journal"
 authors = "Wang, H., Clark, J., Yan, Y., Bradley, S., Chen, R., Zhang, Y., Fu, H., & Tian, Z."
 year = "2026"
 title = "Fairness evaluation of large language models in academic library reference services"
