@@ -12,7 +12,7 @@ Hi 👋, I'm a postdoctoral fellow in Biostatistics and Health Data Science at t
 
 * (Dec 25, 2026) Two of our papers are up! 🎉
 
-    * ["Social Determinants of Health and Alcohol-Associated Hepatitis in the *All of Us* Research Program"](https://doi.org/10.64898/2026.12.19.26371017), a preprint on *medRxiv*.
+    * ["Social Determinants of Health and Alcohol-Associated Hepatitis in the *All of Us* Research Program"](https://www.medrxiv.org/content/10.64898/2026.12.19.26371017v1), a preprint on *medRxiv*.
 
     * With the DHQ team: ["Emerging from Cocoon. Refactoring Digital Humanities Quarterly as a Static Publication"](https://journal.code4lib.org/articles/18631), in *Code4Lib Journal*.
 

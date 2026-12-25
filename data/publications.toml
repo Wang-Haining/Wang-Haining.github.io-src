@@ -255,7 +255,7 @@ authors = "Xiong, C., Wang, H., Jiang, S., Wang, Y., Liu, X., Tu, W., Lai, D., S
 year = "2026"
 title = "Social determinants of health and alcohol-associated hepatitis in the All of Us Research Program"
 venue = "medRxiv"
-url = "https://doi.org/10.64898/2026.12.19.26371017"
+url = "https://www.medrxiv.org/content/10.64898/2026.12.19.26371017v1"
 tags = ["health"]
 links = [
   { kind = "pdf", url = "https://www.medrxiv.org/content/10.64898/2026.12.19.26371017v1.full.pdf" },
