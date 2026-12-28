@@ -1,0 +1,7 @@
+{#- Overrides Flex's nav to mark the current page (styled in custom.css, read by screen readers). -#}
+<nav aria-label="Main">
+  <a href="{{ SITEURL }}/"{% if page and page.save_as == 'index.html' %} aria-current="page"{% endif %}>{{ _('Home') }}</a>
+  {%- for title, link in MENUITEMS %}
+  <a href="{{ link }}"{% if page and link|replace('/', '') == page.url|replace('/', '') %} aria-current="page"{% endif %}>{{ _(title) }}</a>
+  {%- endfor %}
+</nav>

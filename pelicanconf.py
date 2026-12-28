@@ -3,6 +3,7 @@
 from __future__ import unicode_literals
 from datetime import datetime
 import os
+import re
 import tomllib
 
 AUTHOR = 'Haining Wang'
@@ -67,7 +68,7 @@ TRANSLATION_FEED_ATOM = None
 
 # ROBOTS = "index, follow"
 
-CUSTOM_CSS = "static/custom.css?v=12"
+CUSTOM_CSS = "static/custom.css?v=13"
 # CUSTOM_CSS = "../pelican-themes/Flex/static/stylesheet/dark-theme.min.css"
 EXTRA_PATH_METADATA = {
     "extra/CNAME": {"path": "CNAME"},
@@ -221,3 +222,23 @@ import os as _os
 _FONT_DIR = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "content", "extra", "fonts")
 for _f in sorted(_os.listdir(_FONT_DIR)):
     EXTRA_PATH_METADATA["extra/fonts/" + _f] = {"path": "static/fonts/" + _f}
+
+# Curly quotes and apostrophes in page text (dashes and dots stay as typed).
+MARKDOWN = {
+    "extension_configs": {
+        "markdown.extensions.codehilite": {"css_class": "highlight"},
+        "markdown.extensions.extra": {},
+        "markdown.extensions.meta": {},
+        "markdown.extensions.smarty": {"smart_dashes": False, "smart_ellipses": False},
+    },
+    "output_format": "html5",
+}
+
+
+def _curly(text):
+    """Same for the plain strings in data/publications.toml."""
+    text = re.sub(r"(^|[\s(\[])'", "\\1\u2018", re.sub(r"'(?=\d\d\b)", "\u2019", str(text))).replace("'", "\u2019")
+    return re.sub(r'(^|[\s(\[\u2018])"', "\\1\u201c", text).replace('"', "\u201d")
+
+
+JINJA_FILTERS = {"curly": _curly}

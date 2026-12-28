@@ -30,8 +30,8 @@
         <li class="pub" data-tags="{{ p.tags|join(' ') }}">
           <div class="pub-cite">
             {{ authors(p.authors) }} ({{ p.year }}).
-            {% if p.url %}<a class="pub-title" href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}<span class="pub-title">{{ p.title }}</span>{% endif %}{% if p.title[-1] not in '?!.' %}.{% endif %}
-            <em>{{ p.venue }}</em>{% if p.details %}, {{ p.details }}{% endif %}.
+            {% if p.url %}<a class="pub-title" href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title|curly }}</a>{% else %}<span class="pub-title">{{ p.title|curly }}</span>{% endif %}{% if p.title[-1] not in '?!.' %}.{% endif %}
+            <em>{{ p.venue|curly }}</em>{% if p.details %}, {{ p.details }}{% endif %}.
           </div>
           <div class="pub-meta">
             {%- for l in p.links %}
@@ -57,7 +57,7 @@
         {%- for m in MEDIA %}
         <li>
           <span class="media-outlet"><em>{{ m.outlet }}</em>, {{ m.date }}.</span>
-          <a href="{{ m.url }}" target="_blank" rel="noopener">{{ m.title }}</a>{% if m.title[-1] not in '?!.' %}.{% endif %}
+          <a href="{{ m.url }}" target="_blank" rel="noopener">{{ m.title|curly }}</a>{% if m.title[-1] not in '?!.' %}.{% endif %}
           {%- if m.note %} <span class="media-note">{{ m.note }}</span>{% endif %}
         </li>
         {%- endfor %}
