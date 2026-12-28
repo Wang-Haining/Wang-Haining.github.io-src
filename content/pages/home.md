@@ -10,13 +10,13 @@ Hi 👋, I'm a postdoctoral fellow in Biostatistics and Health Data Science at t
 
 ### What's New
 
+* (Dec 28, 2026) My paper ["Ending the NIH Embargo Accelerated Public Access to Funded Research, But Substantial Delays Remain"](https://doi.org/10.1073/pnas.2632834124) is now online at *PNAS*! 🎉
+
 * (Dec 25, 2026) Two of our papers are up! 🎉
 
     * ["Social Determinants of Health and Alcohol-Associated Hepatitis in the *All of Us* Research Program"](https://www.medrxiv.org/content/10.64898/2026.12.19.26371017v1), a preprint on *medRxiv*.
 
     * With the DHQ team: ["Emerging from Cocoon. Refactoring Digital Humanities Quarterly as a Static Publication"](https://journal.code4lib.org/articles/18631), in *Code4Lib Journal*.
-
-* (Dec 14, 2026) My paper ["Ending the NIH Embargo Accelerated Public Access to Funded Research, But Substantial Delays Remain"](https://arxiv.org/pdf/2609.14842) was accepted at *PNAS*! 🎉
 
 * (Nov 27, 2026) Our new preprint ["MedDx, a Training-Free AI Phenotyping Model, Identifies Alcohol Use Disorder in Cirrhosis with Hepatologist-Level Agreement"](https://doi.org/10.64898/2026.11.25.26368618) is on *medRxiv*: a locally deployable language model reads clinical notes and identifies alcohol use disorder at hepatologist level (much more accurate than ICD codes). The skill and code are open on [GitHub](https://github.com/Su-informatics-lab/aud).
 

@@ -12,13 +12,14 @@
 [[pub]]
 section = "journal"
 authors = "Wang, H."
-year = "forthcoming"
+year = "2026"
 title = "Ending the NIH embargo accelerated public access to funded research, but substantial delays remain"
 venue = "Proceedings of the National Academy of Sciences"
-url = "https://arxiv.org/abs/2609.14842"
+details = "124(1), e2632834124"
+url = "https://doi.org/10.1073/pnas.2632834124"
 tags = ["metasci", "health"]
 links = [
-  { kind = "pdf", url = "https://arxiv.org/pdf/2609.14842" },
+  { kind = "pdf", url = "https://www.pnas.org/doi/pdf/10.1073/pnas.2632834124" },
   { kind = "code", url = "https://github.com/Wang-Haining/nih_embargo" },
   { kind = "preprint", url = "https://arxiv.org/abs/2609.14842" },
 ]
