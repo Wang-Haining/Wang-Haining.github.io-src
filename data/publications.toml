@@ -200,7 +200,7 @@ authors = "Riddell, A., Wang, H., & Juola, P."
 year = "2021"
 title = "A call for clarity in contemporary authorship attribution evaluation"
 venue = "Proceedings of Recent Advances in Natural Language Processing (RANLP 2021)"
-details = "1178–1183"
+details = "1174–1179"
 url = "https://doi.org/10.26615/978-954-452-072-4_133"
 tags = ["nlp"]
 links = [ { kind = "data", url = "https://zenodo.org/record/5213898" } ]
