@@ -252,6 +252,19 @@ links = []
 
 [[pub]]
 section = "preprint"
+authors = "Wang, H., & Su, J."
+year = "2026"
+title = "Conflict-of-interest rules in grant review can be gamed"
+venue = "arXiv"
+url = "https://arxiv.org/abs/2612.45574"
+tags = ["metasci"]
+links = [
+  { kind = "pdf", url = "https://arxiv.org/pdf/2612.45574" },
+  { kind = "code", url = "https://github.com/Wang-Haining/RbR" },
+]
+
+[[pub]]
+section = "preprint"
 authors = "Xiong, C., Wang, H., Jiang, S., Wang, Y., Liu, X., Tu, W., Lai, D., Song, Q., Yang, B., Liangpunsakul, S., & Su, J."
 year = "2026"
 title = "Social determinants of health and alcohol-associated hepatitis in the All of Us Research Program"
